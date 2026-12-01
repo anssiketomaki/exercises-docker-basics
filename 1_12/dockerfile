@@ -12,6 +12,7 @@ RUN apt-get install -y nodejs
 WORKDIR /usr/src/app
 COPY . .
 
+
 # see versions, debug
 RUN node -v && npm -v
 
