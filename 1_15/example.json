@@ -1,0 +1,41 @@
+{
+  "export_id": 99481,
+  "generatedAt": "2026-12-04T00:55:00Z",
+  "meta": "{\"source\": \"legacy_crm\", \"retry\": false}",
+  "records": [
+    {
+      "id": "101",
+      "user_name": "Alice Smith",
+      "age": 29,
+      "isActive": true,
+      "contact": {
+        "email": "alice@example.com",
+        "phones": ["+358-40-1234567", null]
+      },
+      "tags": ["vip", "newsletter"],
+      "last_login": "2026/11/30 14:22:01"
+    },
+    {
+      "ID": 102,
+      "fullName": "Bob Jones",
+      "age": "thirty-four",
+      "is_active": "yes",
+      "contact": "bob@example.com",
+      "tags": "beta-tester",
+      "lastLogin": 1733270400,
+      "extra_notes": {
+        "flag": 1,
+        "history": [
+          { "event": "signup", "date": "15-08-2025" },
+          "manual_override"
+        ]
+      }
+    },
+    {
+      "id": null,
+      "user_name": "",
+      "contact": {},
+      "tags": []
+    }
+  ]
+}

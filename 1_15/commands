@@ -1,0 +1,4 @@
+docker build -t jsonchecker .
+docker run -rm -i anssiketomaki/jsonchecker . < example.json
+
+echo '{"badjson": }'| docker run -rm -i anssiketomaki/jsonchecker .
